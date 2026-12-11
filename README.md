@@ -18,24 +18,43 @@ A real-data Financial Data Analysis project examining how U.S. growth, inflation
 
 ---
 
+## Project 2: Macro Regime & Sector Factor Attribution (2019–2026)
+
+Weekly (`W-FRI`) 3-factor OLS regression across 8 U.S. sector ETFs (`XLK`, `XLF`, `XLE`, `XLU`, `XLI`, `XLV`, `XLY`, `XLP`) and 3 India proxies (`^NSEI`, `^CNXIT`, `^NSEBANK`):
+
+$$R_{i,t} = \alpha_i + \beta_{\text{MKT}} R_{\text{MKT},t} + \beta_{10\text{Y}} \Delta y_{10\text{Y},t} + \beta_{\text{DXY}} R_{\text{DXY},t} + \varepsilon_{i,t}$$
+
+**2025–2026 Regime Highlights:**
+- **US Energy (`XLE`):** `+22.33%` annualized alpha, `+9.333` sensitivity to `+1%` 10Y yield move.
+- **US Tech (`XLK`):** `1.480` market beta (`R² = 0.840`), `+2.415` 10Y yield beta.
+- **India Divergence:** **Nifty Bank (`^NSEBANK`)** delivered `+12.15%` annualized alpha vs. **Nifty IT (`^CNXIT`)** at `-12.76%` annualized alpha.
+
+---
+
 ## Project Structure
 
 ```text
 fed-macro-resilience-analysis/
 ├── data/
-│   ├── us_macro_resilience_2019_2026.xlsx   # Styled 4-tab Excel workbook
-│   ├── regime_scorecard_2019_2026.csv       # Regime-level return, vol & drawdown KPIs
-│   ├── macro_annual_worldbank.csv           # World Bank USA & India GDP, CPI, Unemployment
-│   ├── fomc_sep_dec2026_vs_sept2026.csv     # Official Fed SEP Table 1 medians (2026–2029)
-│   ├── market_daily_2019_2026.csv           # 2,059+ daily observations + 10Y-3M spread
-│   └── market_monthly_2019_2026.csv         # Month-end returns & 12M rolling volatility
+│   ├── us_macro_resilience_2019_2026.xlsx        # Project 1 styled 4-tab Excel workbook
+│   ├── sector_factor_attribution_2019_2026.xlsx  # Project 2 styled 2-tab Excel workbook
+│   ├── regime_scorecard_2019_2026.csv
+│   ├── macro_annual_worldbank.csv
+│   ├── fomc_sep_dec2026_vs_sept2026.csv
+│   ├── market_daily_2019_2026.csv
+│   ├── market_monthly_2019_2026.csv
+│   ├── sector_regime_performance_2019_2026.csv
+│   └── sector_factor_attribution_2019_2026.csv
 ├── charts/
 │   ├── 01_macro_resilience_us_vs_india.png
 │   ├── 02_yield_curve_vs_sp500_drawdown.png
 │   ├── 03_fomc_sep_sept_vs_dec2026.png
-│   └── 04_cross_asset_regime_scorecard.png
+│   ├── 04_cross_asset_regime_scorecard.png
+│   ├── 05_sector_factor_betas_2025_2026.png
+│   └── 06_sector_regime_annualized_returns.png
 ├── src/
-│   └── build_analysis.py                    # End-to-end reproducible Python pipeline
+│   ├── build_analysis.py                         # Project 1 pipeline
+│   └── sector_factor_attribution.py              # Project 2 OLS pipeline
 ├── requirements.txt
 └── README.md
 ```

@@ -1,0 +1,34 @@
+Regime,Ticker,Sector,Annualized_Return_Pct,Annualized_Vol_Pct,Max_Drawdown_Pct
+1. ZIRP & Stimulus (2019-2021),XLK,US Tech (XLK),42.61,27.42,-31.15
+1. ZIRP & Stimulus (2019-2021),XLF,US Financials (XLF),20.11,29.35,-42.86
+1. ZIRP & Stimulus (2019-2021),XLE,US Energy (XLE),4.19,39.88,-62.99
+1. ZIRP & Stimulus (2019-2021),XLU,US Utilities (XLU),14.89,24.44,-36.07
+1. ZIRP & Stimulus (2019-2021),XLI,US Industrials (XLI),19.94,25.84,-42.33
+1. ZIRP & Stimulus (2019-2021),XLV,US Healthcare (XLV),20.44,20.1,-28.4
+1. ZIRP & Stimulus (2019-2021),XLY,US Cons. Disc. (XLY),28.35,23.25,-33.91
+1. ZIRP & Stimulus (2019-2021),XLP,US Cons. Staples (XLP),18.28,18.15,-24.51
+1. ZIRP & Stimulus (2019-2021),^NSEI,Nifty 50,17.17,21.31,-38.44
+1. ZIRP & Stimulus (2019-2021),^CNXIT,Nifty IT,38.9,23.51,-33.35
+1. ZIRP & Stimulus (2019-2021),^NSEBANK,Nifty Bank,9.01,29.91,-47.86
+2. Inflation Shock & Tightening (2022-2024),XLK,US Tech (XLK),10.78,24.92,-33.13
+2. Inflation Shock & Tightening (2022-2024),XLF,US Financials (XLF),8.94,18.52,-25.81
+2. Inflation Shock & Tightening (2022-2024),XLE,US Energy (XLE),18.74,25.94,-26.04
+2. Inflation Shock & Tightening (2022-2024),XLU,US Utilities (XLU),5.47,18.05,-25.26
+2. Inflation Shock & Tightening (2022-2024),XLI,US Industrials (XLI),9.71,16.89,-21.64
+2. Inflation Shock & Tightening (2022-2024),XLV,US Healthcare (XLV),1.15,14.06,-16.06
+2. Inflation Shock & Tightening (2022-2024),XLY,US Cons. Disc. (XLY),3.06,24.93,-39.44
+2. Inflation Shock & Tightening (2022-2024),XLP,US Cons. Staples (XLP),3.36,13.13,-16.3
+2. Inflation Shock & Tightening (2022-2024),^NSEI,Nifty 50,10.32,13.71,-16.47
+2. Inflation Shock & Tightening (2022-2024),^CNXIT,Nifty IT,3.48,20.42,-32.73
+2. Inflation Shock & Tightening (2022-2024),^NSEBANK,Nifty Bank,11.81,16.97,-17.07
+3. Tightening Into Strength (2025-2026),XLK,US Tech (XLK),16.25,29.46,-26.23
+3. Tightening Into Strength (2025-2026),XLF,US Financials (XLF),7.99,17.31,-15.54
+3. Tightening Into Strength (2025-2026),XLE,US Energy (XLE),24.09,23.7,-18.79
+3. Tightening Into Strength (2025-2026),XLU,US Utilities (XLU),9.36,15.69,-16.05
+3. Tightening Into Strength (2025-2026),XLI,US Industrials (XLI),12.64,18.97,-17.57
+3. Tightening Into Strength (2025-2026),XLV,US Healthcare (XLV),16.51,17.14,-13.64
+3. Tightening Into Strength (2025-2026),XLY,US Cons. Disc. (XLY),1.77,22.27,-24.17
+3. Tightening Into Strength (2025-2026),XLP,US Cons. Staples (XLP),9.74,14.82,-9.69
+3. Tightening Into Strength (2025-2026),^NSEI,Nifty 50,4.27,13.21,-15.56
+3. Tightening Into Strength (2025-2026),^CNXIT,Nifty IT,-11.39,24.14,-42.23
+3. Tightening Into Strength (2025-2026),^NSEBANK,Nifty Bank,12.05,15.7,-18.32
