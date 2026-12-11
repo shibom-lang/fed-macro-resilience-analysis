@@ -1,0 +1,16 @@
+Regime,Asset,Start_Price,End_Price,Annualized_Return_Pct,Annualized_Vol_Pct,Max_Drawdown_Pct,Avg_US10Y_Pct,Avg_10Y_3M_Spread_Pct
+1. ZIRP & Stimulus (2019-2021),SP500,2510.03,4766.18,23.87,22.18,-33.92,1.49,0.68
+1. ZIRP & Stimulus (2019-2021),Nasdaq,6665.94,15644.97,32.95,24.4,-30.12,1.49,0.68
+1. ZIRP & Stimulus (2019-2021),Gold,1281.0,1828.6,12.62,16.41,-18.91,1.49,0.68
+1. ZIRP & Stimulus (2019-2021),DXY,96.82,95.67,-0.4,5.62,-13.01,1.49,0.68
+1. ZIRP & Stimulus (2019-2021),Nifty50,10792.5,17354.05,17.18,21.31,-38.44,1.49,0.68
+2. Inflation Shock & Tightening (2022-2024),SP500,4796.56,5881.63,7.05,17.23,-25.43,3.71,-0.29
+2. Inflation Shock & Tightening (2022-2024),Nasdaq,15832.8,19310.79,6.86,23.15,-35.49,3.71,-0.29
+2. Inflation Shock & Tightening (2022-2024),Gold,1800.1,2641.0,13.67,14.62,-20.18,3.71,-0.29
+2. Inflation Shock & Tightening (2022-2024),DXY,96.24,108.49,4.09,7.39,-12.57,3.71,-0.29
+2. Inflation Shock & Tightening (2022-2024),Nifty50,17625.7,23644.8,10.32,13.71,-16.47,3.71,-0.29
+3. Tightening Into Strength (2025-2026),SP500,5881.63,7046.57,9.76,17.0,-18.9,4.43,0.52
+3. Tightening Into Strength (2025-2026),Nasdaq,19310.79,23334.34,10.24,22.89,-23.87,4.43,0.52
+3. Tightening Into Strength (2025-2026),Gold,2641.0,3667.2,18.43,25.11,-33.9,4.43,0.52
+3. Tightening Into Strength (2025-2026),DXY,108.49,105.68,-1.35,6.46,-12.5,4.43,0.52
+3. Tightening Into Strength (2025-2026),Nifty50,23742.9,25718.65,4.2,13.21,-15.56,4.43,0.52
